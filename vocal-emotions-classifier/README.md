@@ -4,14 +4,6 @@
 
 The **Vocal Emotions Classifier** is a machine learning-powered application that detects emotions from speech audio files. By leveraging advanced audio processing techniques and deep learning, this project identifies emotions such as happiness, sadness, anger, and more from uploaded audio files. The application is built using **Streamlit** for the user interface, **TensorFlow** for the deep learning model, and **Librosa** for audio feature extraction.
 
-## Features
-
-* 🎤  **Audio File Support** : Upload audio files in various formats (e.g., `.wav`, `.mp3`, `.flac`, `.ogg`, `.m4a`, `.aac`).
-* 🔄  **Automatic Conversion** : Non-WAV files are automatically converted to WAV format using [pydub](vscode-file://vscode-app/c:/Users/sayan/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/code/electron-sandbox/workbench/workbench.html).
-* 🎯  **Emotion Detection** : Predicts emotions such as `happy`, `sad`, `angry`, `neutral`, and more.
-* 📈  **Confidence Score** : Displays the confidence level of the predicted emotion.
-* 🛠  **Real-Time Feedback** : Progress bars and status updates during audio processing.
-* 🎉  **Interactive UI** : Built with Streamlit for a seamless and user-friendly experience.
 
 ## How It Works
 
@@ -41,25 +33,20 @@ The **Vocal Emotions Classifier** is a machine learning-powered application that
 
 ### Steps
 
-1. Clone the repository:
-
-   **git** **clone** **https://github.com/sayan-in-tech/vocal-emotions-cl**assifier.git
-
-   **cd** **vocal-emotions-classifier**
-2. Create and activate a virtual environment:
+1. Create and activate a virtual environment:
 
    **python** **-m** **venv** **venv**
 
    **venv\Scripts\activate**  **# On Windows**
 
    **source** **venv/bin/activate**  **# On macOS/Linux**
-3. Install dependencies:
+2. Install dependencies:
 
    **pip** **install** **-r** **requirements.txt**
-4. Run the application:
+3. Run the application:
 
    **streamlit** **run** **app.py**
-5. Open the application in your browser at `http://localhost:8501`.
+3. Open the application in your browser at `http://localhost:8501`.
 
 ## File Structure
 
@@ -96,12 +83,12 @@ The main application file that:
 
 ### 2. **[audio_formatter.py](vscode-file://vscode-app/c:/Users/sayan/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/code/electron-sandbox/workbench/workbench.html)**
 
-A utility script for converting audio files to WAV format using [pydub](vscode-file://vscode-app/c:/Users/sayan/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/code/electron-sandbox/workbench/workbench.html).
+A utility script for converting audio files to WAV format using [pydub]
 
 ### 3. **Models**
 
 * **`emotion_recognition_model.keras`** : A TensorFlow model trained on multiple datasets (e.g., RAVDESS, CREMA-D, TESS, SAVEE).
-* **[scaler_params.npy](vscode-file://vscode-app/c:/Users/sayan/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/code/electron-sandbox/workbench/workbench.html)** : Contains mean and scale values for feature normalization.
+* **[scaler_params.npy]
 * **`label_encoder.pkl`** : Maps numerical predictions to emotion labels.
 
 ## Datasets
